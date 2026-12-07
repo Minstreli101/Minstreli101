@@ -29,3 +29,7 @@ I like the whole path: from messy data to a screen someone actually uses.
 | [tile-adventure-game](https://github.com/Minstreli101/tile-adventure-game) | 2D tile-based game with enemies and levels |
 | [ascii-console-game-cpp](https://github.com/Minstreli101/ascii-console-game-cpp) | Real-time game drawn with ASCII in the Windows console |
 | [producer-consumer-semaphores-java](https://github.com/Minstreli101/producer-consumer-semaphores-java) | Bounded-buffer problem with threads and a custom semaphore |
+
+### Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-minsterli)
