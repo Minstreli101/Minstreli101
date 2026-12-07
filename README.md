@@ -5,7 +5,7 @@
 Computer Science graduate (Data Science track) from **MSA University**, Huawei **HCIA-AI** certified.
 I like the whole path: from messy data to a screen someone actually uses.
 
-📍 Moving to Saudi Arabia in January 2027, open to data, AI and front-end roles.
+📍 Open to data, AI and front-end roles.
 
 ### Tech I work with
 
